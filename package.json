@@ -1,0 +1,19 @@
+{
+  "name": "com.judink.animation-edit-tool",
+  "version": "0.1.0",
+  "displayName": "Humanoid Animation Edit Tool",
+  "description": "A Unity Editor window for previewing and editing Humanoid AnimationClip poses and keyframes.",
+  "unity": "2022.3",
+  "author": {
+    "name": "judink",
+    "url": "https://github.com/judink"
+  },
+  "license": "MIT",
+  "keywords": [
+    "animation",
+    "humanoid",
+    "editor",
+    "keyframe",
+    "dope-sheet"
+  ]
+}

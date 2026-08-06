@@ -1,0 +1,8 @@
+{
+  "name": "Judink.AnimationEditTool.Editor",
+  "rootNamespace": "Judink.AnimationEditTool.Editor",
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true
+}
